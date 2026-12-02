@@ -157,7 +157,13 @@ iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocola
     setx SYSWIN "$env:APPDATA\\..\\Local\\Programs\\syswin"
 ```
 
-# Cygwin (developers)
+# Cygwin (optional)
+
+* (optional) Gitwin assumes GitBash POSIX instead of Cygwin POSIX.
+
+A full Cygwin might not be available in institutional environments.
+
+We provide these reference instructions get them to work in parallel.
 
 ```pwsh
     choco install cygwin --params "/InstallDir:C:/cygwin /DesktopIcon"
@@ -165,8 +171,13 @@ iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocola
     setx CYGWIN "c:/cygwin  winsymlinks:native"
 ```
 
-# Cygwin paths (developers)
+# Cygwin paths (optional)
 
+* (optional) Gitwin assumes GitBash POSIX instead of Cygwin POSIX.
+
+A full Cygwin might not be available in institutional environments.
+
+We provide these reference instructions get them to work in parallel.
 
 ```pwsh
     cd c:/
