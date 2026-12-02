@@ -68,9 +68,27 @@ We can clone its `pacman` package management facility and reintegrate it into gi
 
 
 
+
+# WinGet
+
+* (optional) Install or update WinGet if it is not up to date.
+
+```pwsh
+    Install-PackageProvider -Name NuGet -Force
+    Install-Module -Name Microsoft.WinGet.Client -Force -Repository PSGallery
+    Repair-WinGetPackageManager -AllUsers
+```
+
+
 # Powershell
 
 Use Powershell 7 which provides core features like the ternary conditional assignment operator.
+
+* (optional) Install or upgrade Powershell if it is not up to date.
+
+```pwsh
+    winget install --id Microsoft.PowerShell --source winget
+```
 
 * Set powershell execution policy to bypass to be able to execute scripts.
 
@@ -83,8 +101,6 @@ Use Powershell 7 which provides core features like the ternary conditional assig
 ```pwsh
     Install-Module powershell-yaml
 ```
-
-
 
 # Chocolatey
 
