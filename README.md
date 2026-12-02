@@ -202,7 +202,22 @@ For this reason, on a managed desktop machine it is best to install Git with the
 ```
 
 
+* d) drive g: (@all-users)
 
+This option allows both Cygwin and Git / MSys POSIX systems to co-exist.
+
+We install Cygwin on the `C:`drive and install GitBash on the `G:` drive.
+
+
+```pwsh
+    mkdir -p $env:APPDATA\\..\\Local\\Programs\\Git
+
+    choco install git.install -y --install-arguments="'/DIR=""g:\gitwin""'"  --force --params "/SChannel /Symlinks /PseudoConsoleSupport"
+
+    junction c:/gitwin g:/gitwin
+
+    setx MSYS "c:/gitwin  winsymlinks:native"
+```
 
 
 # Pacman
