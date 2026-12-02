@@ -315,22 +315,22 @@ For this reason, on a managed desktop, it is best to install a managed machine-s
 
 * b) winget system-wide:  (@fails - needs admin)
 
-    winget install -e --id Python.Python.3.13 --scope machine
+    winget install -e --id Python.Python.3.15 --scope machine
 
 
 * c) winget user-space:  (@use-this! - local user)
 
-    winget install -e --id Python.Python.3.13 --scope user
+    winget install -e --id Python.Python.3.15 --scope user
     
 
 
 add local pip scripts and site-packages to your %PATH% :
 
 ```text
-    %USERPROFILE%\AppData\..\Local\Programs\Python\Python313\Scripts
-    %USERPROFILE%\AppData\..\Local\Programs\Python\Python313\Site-Packages
-    %USERPROFILE%\AppData\Roaming\Python\Python313\Scripts
-    %USERPROFILE%\AppData\Roaming\Python\Python313\Site-packages    
+    %USERPROFILE%\AppData\..\Local\Programs\Python\Python315\Scripts
+    %USERPROFILE%\AppData\..\Local\Programs\Python\Python315\Site-Packages
+    %USERPROFILE%\AppData\Roaming\Python\Python315\Scripts
+    %USERPROFILE%\AppData\Roaming\Python\Python315\Site-packages    
 ```
 
 
