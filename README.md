@@ -157,9 +157,15 @@ iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocola
     setx SYSWIN "$env:APPDATA\\..\\Local\\Programs\\syswin"
 ```
 
+# Cygwin (developers)
 
+```pwsh
+    choco install cygwin --params "/InstallDir:C:/cygwin /DesktopIcon"
 
-# Cygwin POSIX
+    setx CYGWIN "c:/cygwin  winsymlinks:native"
+```
+
+# Cygwin paths (developers)
 
 
 ```pwsh
@@ -178,7 +184,7 @@ iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocola
 ```
 
 
-# GitBash
+# GitBash (operators)
 
 Our objective is to get a working `pacman` package manager and interpreted and compiled languages.
 
@@ -239,7 +245,7 @@ We install Cygwin on the `C:`drive and install GitBash on the `G:` drive.
 ```
 
 
-# GitBash POSIX
+# GitBash Paths (operators)
 
 
 ```pwsh
