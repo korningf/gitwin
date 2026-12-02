@@ -210,9 +210,9 @@ We install Cygwin on the `C:`drive and install GitBash on the `G:` drive.
 
 
 ```pwsh
-    mkdir -p $env:APPDATA\\..\\Local\\Programs\\Git
+    cd g:/
 
-    choco install git.install -y --install-arguments="'/DIR=""g:\gitwin""'"  --force --params "/SChannel /Symlinks /PseudoConsoleSupport"
+    choco install git.install -y --install-arguments="'/DIR=""g:/gitwin""'"  --force --params "/SChannel /Symlinks /PseudoConsoleSupport"
 
     junction c:/gitwin g:/gitwin
 
