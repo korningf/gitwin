@@ -159,6 +159,25 @@ iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocola
 
 
 
+# Cygwin POSIX
+
+
+```pwsh
+    cd c:/
+    junction bin/ g:/cygwin/bin/
+    junction sbin/ g:/cygwin/sbin/
+    junction dev/ g:/cygwin/dev/
+    junction etc/ g:/cygwin/etc/
+    junction lib/ g:/cygwin/lib/
+    junction mnt/ g:/cygwin/mnt/
+    junction proc/ g:/cygwin/proc/
+    junction usr/ g:/cygwin/usr/
+    junction share/ g:/cygwin/share/
+    junction tmp/ g:/cygwin/tmp/
+    junction var/ g:/cygwin/var/
+```
+
+
 # GitBash
 
 Our objective is to get a working `pacman` package manager and interpreted and compiled languages.
@@ -218,6 +237,24 @@ We install Cygwin on the `C:`drive and install GitBash on the `G:` drive.
 
     setx MSYS "c:/gitwin  winsymlinks:native"
 ```
+
+
+# GitBash POSIX
+
+
+```pwsh
+    cd g:/
+    junction bin/ g:/gitwin/bin/
+    junction cmd/ g:/gitwin/cmd/
+    junction dev/ g:/gitwin/dev/
+    junction etc/ g:/gitwin/etc/
+    junction lib/ g:/gitwin/lib/
+    junction proc/ g:/gitwin/proc/
+    junction usr/ g:/gitwin/usr/
+    junction tmp/ g:/gitwin/tmp/
+    junction var/ g:/gitwin/var/
+```
+
 
 
 # Pacman
