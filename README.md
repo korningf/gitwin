@@ -198,7 +198,7 @@ For this reason, on a managed desktop machine it is best to install Git with the
 
     junction c:/gitwin $env:APPDATA/../Local/Programs/Git
 
-    setx MSYS "c:/gitwin  winsymlinks:native"
+    setx MSYS "g:/gitwin  winsymlinks:native"
 ```
 
 
